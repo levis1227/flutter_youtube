@@ -1,6 +1,6 @@
-# flutter_curso_alura
+# flutter_youtube
 
-A new Flutter project.
+Um projeto feito para tentar replicar a estética do youtube e algumas funcionalidade.
 
 ## Getting Started
 
